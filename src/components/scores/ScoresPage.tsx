@@ -690,7 +690,11 @@ function ScoresPage() {
         <div className="footer-box">
           <div className="footer-title">使用说明</div>
           <div className="footer-content">
-            点击乐谱可查看详情、跳转灰机WIKI，详情中可标记已获得；分类下还可使用「快速标记」点击/拖动批量操作，记录保存在本地，刷新后仍然有效。
+            点击乐谱查看详情，跳转维基。
+            <br />
+            可标记已获得乐谱，使用「快速标记」点击/拖动批量操作。
+            <br />
+            记录保存在本地，长期使用请导出备份。
             <br />
             乐谱相关数据来自
             <a
