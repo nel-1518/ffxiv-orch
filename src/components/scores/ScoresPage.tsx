@@ -617,11 +617,26 @@ function ScoresPage() {
             {/* 结果统计 */}
             <div className="result-row">
               <span className="area-label">
-                {activeType === ALL ? '全部乐谱' : activeType} · {filtered.length} 首
+                {activeType === ALL ? '全部乐谱' : activeType}
               </span>
               <span className="result-hint">
-                已收集 {statInfo.owned}/{statInfo.total}（{collectPercent}%）
+                共 {filtered.length} 首 · 已收集 {statInfo.owned} 首（{collectPercent}%）
               </span>
+            </div>
+
+            {/* 收集进度条 */}
+            <div
+              className="collect-progress"
+              role="progressbar"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={collectPercent}
+              aria-label="收集进度"
+            >
+              <div
+                className="collect-progress-fill"
+                style={{ width: `${collectPercent}%` }}
+              />
             </div>
 
             {/* 乐谱列表 */}
