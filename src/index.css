@@ -30,6 +30,8 @@
   --accent-blue: #2b5278;
   --accent-blue-light: #3d576b;
   --accent-gold: #a5876a;
+  /* 深一档的金色：白字按钮背景使用，提升文字对比度（白字约 4.5:1） */
+  --accent-gold-deep: #8f7154;
   --title-serif: 'Times New Roman', 'Songti SC', serif;
   --sans: 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
   --mono: ui-monospace, Consolas, 'Courier New', monospace;

@@ -60,8 +60,8 @@
   align-items: center;
   gap: 6px;
   padding: 7px 14px;
-  background: #8e775c;
-  color: #d9cca3;
+  background: #7d6851;
+  color: #ebdfc0;
   font-size: 13px;
   border-radius: 999px;
   /* 透明边框占位：active 时切换为高亮边框不改变按钮尺寸，避免布局跳动 */
@@ -80,10 +80,10 @@
   line-height: 16px;
 }
 .type-btn:hover:not(.active) {
-  background: #9e876b;
+  background: #8a7458;
 }
 .type-btn.active {
-  background: #a5876a;
+  background: var(--accent-gold-deep);
   color: #fff;
   border: 1px solid #d9b98a;
   box-shadow: inset 0 -3px 0 #5a4a38;
@@ -158,13 +158,13 @@
   transition: all 0.2s;
 }
 .filter-toggle:hover {
-  border-color: var(--accent-gold);
-  color: var(--accent-gold);
+  border-color: var(--accent-gold-deep);
+  color: var(--accent-gold-deep);
 }
 .filter-toggle.active {
   color: #fff;
-  background: var(--accent-gold);
-  border-color: var(--accent-gold);
+  background: var(--accent-gold-deep);
+  border-color: var(--accent-gold-deep);
 }
 /* 快速标记入口按钮（仅具体分类下显示） */
 .quick-mark-toggle {
@@ -204,8 +204,8 @@
   transition: all 0.2s;
 }
 .io-btn:hover {
-  border-color: var(--accent-gold);
-  color: var(--accent-gold);
+  border-color: var(--accent-gold-deep);
+  color: var(--accent-gold-deep);
 }
 
 /* 快速标记提示条 */
@@ -230,8 +230,8 @@
   color: #fff;
   padding: 6px 16px;
   white-space: nowrap;
-  background: var(--accent-gold);
-  border: 1px solid var(--accent-gold);
+  background: var(--accent-gold-deep);
+  border: 1px solid var(--accent-gold-deep);
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.2s;
@@ -365,8 +365,8 @@
 }
 .load-more-btn {
   padding: 9px 30px;
-  background: #8e775c;
-  color: #f2e6ce;
+  background: #7d6851;
+  color: #ebdfc0;
   font-size: 14px;
   border-radius: 999px;
   box-shadow:
@@ -375,7 +375,7 @@
   transition: all 0.2s;
 }
 .load-more-btn:hover {
-  background: #a5876a;
+  background: var(--accent-gold-deep);
   color: #fff;
 }
 
@@ -528,7 +528,7 @@
 }
 /* 一键标记确认弹窗：确认按钮（金色主操作） */
 .modal-confirm {
-  background: var(--accent-gold);
+  background: var(--accent-gold-deep);
   color: #fff;
 }
 .modal-confirm:hover {
@@ -542,18 +542,18 @@
 }
 /* 详情弹窗：标记/取消标记按钮（金色主操作；已获得时变灰提示可取消） */
 .modal-mark {
-  background: var(--accent-gold);
+  background: var(--accent-gold-deep);
   color: #fff;
 }
 .modal-mark:hover:not(.checked) {
   filter: brightness(1.08);
 }
 .modal-mark.checked {
-  background: #8e775c;
-  color: #f2e6ce;
+  background: #7d6851;
+  color: #ebdfc0;
 }
 .modal-mark.checked:hover {
-  background: #a5876a;
+  background: #8a7458;
   color: #fff;
 }
 .modal-text-link {
@@ -609,13 +609,13 @@
   white-space: nowrap;
 }
 .filter-option-btn:hover {
-  border-color: var(--accent-gold);
-  color: var(--accent-gold);
+  border-color: var(--accent-gold-deep);
+  color: var(--accent-gold-deep);
 }
 .filter-option-btn.active {
   color: #fff;
-  background: var(--accent-gold);
-  border-color: var(--accent-gold);
+  background: var(--accent-gold-deep);
+  border-color: var(--accent-gold-deep);
   box-shadow: inset 0 -3px 0 #5a4a38;
 }
 .filter-check-row {
